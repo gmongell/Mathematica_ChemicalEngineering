@@ -2,6 +2,8 @@
 
 A mixed archive of reaction-engineering calculations, process-modeling work, and partial-differential-equation teaching materials. Some entries retain third-party textbook or demonstration provenance.
 
+**Mongelli Labs:** [Scientific consulting, technical research, and scientific software](https://mongellilabs.wordpress.com/).
+
 ## Functions and engineering applications
 
 | Files | Observed or inferred function | Engineering use and status |
