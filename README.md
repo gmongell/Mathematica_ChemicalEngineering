@@ -1,5 +1,7 @@
 # Chemical-engineering models and mathematical-method notebooks
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Reactor staging and conversion](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/reactors.md) · [Step response and process control](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/control.md) · [Vapor-liquid equilibrium and separations](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/separation.md) · [Diffusion and boundary values](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/transport.md)
+
 A mixed archive of reaction-engineering calculations, process-modeling work, and partial-differential-equation teaching materials. Some entries retain third-party textbook or demonstration provenance.
 
 **Mongelli Labs:** [Scientific consulting, technical research, and scientific software](https://mongellilabs.wordpress.com/).
